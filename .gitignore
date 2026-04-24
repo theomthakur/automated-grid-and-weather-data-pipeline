@@ -1,0 +1,8 @@
+venv/
+data/
+.tmp_dagster_home_*/
+dbt_project/logs/
+dbt_project/target/
+dbt_project/.user.yml
+**/__pycache__/
+*.pyc

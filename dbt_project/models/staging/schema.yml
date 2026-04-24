@@ -1,0 +1,15 @@
+version: 2
+sources:
+  - name: raw_data
+    tables:
+      - name: weather
+        meta:
+          dagster:
+            asset_key: ["raw_weather_parquet"]
+      - name: eia_load
+        meta:
+          dagster:
+            asset_key: ["raw_eia_load_parquet"]
+models:
+  - name: stg_weather
+  - name: stg_eia_load

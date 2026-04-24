@@ -1,0 +1,6 @@
+dbt_project:
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/db/pipeline.duckdb
+  target: dev
